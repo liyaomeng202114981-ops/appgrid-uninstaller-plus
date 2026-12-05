@@ -60,17 +60,17 @@ GNOME Shell 应用网格的右键卸载扩展。替代只支持部分来源的
 一条命令：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/liyaomeng202114981-ops/appgrid-uninstaller-plus/main/install.sh | bash
+curl -fsSL https://github.com/liyaomeng202114981-ops/appgrid-uninstaller-plus/releases/latest/download/install.sh | bash
 ```
 
-它会从 GitHub Releases 下载 `uninstall-hub.zip`，安装到当前用户目录，并尝试启用扩展。
+它会从同一个 Release 下载 `uninstall-hub.zip`，安装到当前用户目录，并尝试启用扩展。
 
 也可以先下载再执行，方便检查脚本：
 
 ```bash
-curl -fLO https://raw.githubusercontent.com/liyaomeng202114981-ops/appgrid-uninstaller-plus/main/install.sh
-less install.sh
-bash install.sh
+curl -fL -o /tmp/uninstall-hub-install.sh https://github.com/liyaomeng202114981-ops/appgrid-uninstaller-plus/releases/latest/download/install.sh
+less /tmp/uninstall-hub-install.sh
+bash /tmp/uninstall-hub-install.sh
 ```
 
 GNOME Shell 运行中不会扫描新安装的扩展。安装完成后如果右键菜单没有出现，请**注销并重新登录**，然后执行：
