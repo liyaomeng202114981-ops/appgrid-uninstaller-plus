@@ -1,0 +1,262 @@
+# Chinese (Simplified) translations for Uninstall Hub.
+# This file is distributed under the same license as the extension.
+msgid ""
+msgstr ""
+"Project-Id-Version: uninstall-hub 3\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 13:08+0800\n"
+"PO-Revision-Date: 2026-12-04 13:08+0800\n"
+"Last-Translator: Uninstall Hub\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%s package could not be removed."
+msgstr "%s 软件包无法移除。"
+
+msgid "%s package removed."
+msgstr "%s 软件包已移除。"
+
+msgid "Also delete app data and settings"
+msgstr "同时删除应用数据和设置"
+
+msgid "Also delete the AppImage file"
+msgstr "同时删除 AppImage 文件"
+
+msgid "Also purge snap data"
+msgstr "同时清除 Snap 数据"
+
+msgid "Application"
+msgstr "应用"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Cannot uninstall \"%s\""
+msgstr "无法卸载“%s”"
+
+msgid "Core system application"
+msgstr "核心系统应用"
+
+msgid "Could not open Software."
+msgstr "无法打开软件商店。"
+
+msgid "Could not open Steam."
+msgstr "无法打开 Steam。"
+
+msgid "Could not remove the menu entry: "
+msgstr "无法移除菜单项："
+
+msgid "Could not start Steam."
+msgstr "无法启动 Steam。"
+
+msgid "Could not start the Wine uninstaller."
+msgstr "无法启动 Wine 卸载程序。"
+
+msgid "Could not start the custom uninstall command."
+msgstr "无法启动自定义卸载命令。"
+
+msgid "Custom uninstall command"
+msgstr "自定义卸载命令"
+
+msgid "Installed size"
+msgstr "安装大小"
+
+msgid "Manual launcher"
+msgstr "手动启动器"
+
+msgid "Menu entry"
+msgstr "菜单项"
+
+msgid "Menu entry removed, but the AppImage could not be deleted: "
+msgstr "菜单项已移除，但无法删除 AppImage："
+
+msgid "Menu entry removed."
+msgstr "菜单项已移除。"
+
+msgid "No desktop entry was found for this application."
+msgstr "未找到此应用的桌面入口文件。"
+
+msgid "OK"
+msgstr "确定"
+
+msgid "Only the menu entry will be removed. Application files stay on disk."
+msgstr "只会移除菜单项，应用文件仍保留在磁盘上。"
+
+msgid "Opened Software for this application."
+msgstr "已为这个应用打开软件商店。"
+
+msgid "Opened Software."
+msgstr "已打开软件商店。"
+
+msgid "Opened Steam."
+msgstr "已打开 Steam。"
+
+msgid "Opened the Wine uninstaller."
+msgstr "已打开 Wine 卸载程序。"
+
+msgid "Package"
+msgstr "软件包"
+
+msgid "Removed the AppImage and its menu entry."
+msgstr "已删除 AppImage 及其菜单项。"
+
+msgid "Removed the menu entry. The application files were left in place."
+msgstr "已移除菜单项，应用文件仍保留在原处。"
+
+msgid "Software"
+msgstr "软件商店"
+
+msgid "Started the custom uninstall command."
+msgstr "已启动自定义卸载命令。"
+
+msgid "Steam will ask whether to uninstall this game."
+msgstr "Steam 会询问是否卸载此游戏。"
+
+msgid "System application"
+msgstr "系统应用"
+
+msgid "The custom uninstall command is empty or invalid."
+msgstr "自定义卸载命令为空或无效。"
+
+msgid "The installer could not be identified. Software will be opened."
+msgstr "无法识别安装程序，将打开软件商店。"
+
+msgid "The menu entry no longer exists."
+msgstr "菜单项已不存在。"
+
+msgid "The package owner could not be identified. You can remove the menu launcher, but the application files will stay."
+msgstr "无法识别软件包归属。你可以移除菜单启动器，但应用文件会保留。"
+
+msgid "This action cannot be undone."
+msgstr "此操作无法撤销。"
+
+msgid "This application has no desktop entry that can be removed safely."
+msgstr "此应用没有可安全移除的桌面入口文件。"
+
+msgid "This is a core system application."
+msgstr "这是核心系统应用。"
+
+msgid "This is a core system package and is protected from removal."
+msgstr "这是核心系统软件包，受保护，无法移除。"
+
+msgid "This is a protected system application."
+msgstr "这是受保护的系统应用。"
+
+msgid "Uninstall"
+msgstr "卸载"
+
+msgid "Uninstall \"%s\"?"
+msgstr "卸载“%s”？"
+
+msgid "Uninstall complete"
+msgstr "卸载完成"
+
+msgid "Uninstall failed"
+msgstr "卸载失败"
+
+msgid "Uninstaller opened"
+msgstr "已打开卸载程序"
+
+msgid "Uninstalling…"
+msgstr "正在卸载…"
+
+msgid "Uninstall…"
+msgstr "卸载…"
+
+msgid "Unknown"
+msgstr "未知"
+
+msgid "Unsupported application type."
+msgstr "不支持此应用类型。"
+
+msgid "Version"
+msgstr "版本"
+
+msgid "Web app shortcut"
+msgstr "网页应用快捷方式"
+
+msgid "Wine was not found."
+msgstr "未找到 Wine。"
+
+msgid "Wine will open its uninstaller. Choose the program there."
+msgstr "Wine 会打开卸载程序，请在那里选择要卸载的程序。"
+
+msgid "snap or pkexec was not found."
+msgstr "未找到 snap 或 pkexec。"
+
+msgid "user"
+msgstr "用户"
+
+msgid "system"
+msgstr "系统"
+msgid "Empty path."
+msgstr "路径为空。"
+
+msgid "This Wine application could not be located. Wine will open its uninstaller."
+msgstr "无法定位这个 Wine 应用。将打开 Wine 卸载程序。"
+
+msgid "The installation folder for this Wine application could not be found. Wine will open its uninstaller."
+msgstr "找不到这个 Wine 应用的安装目录。将打开 Wine 卸载程序。"
+
+msgid "The Wine installation could not be located."
+msgstr "无法定位 Wine 安装目录。"
+
+msgid "The Wine installation path is not safe to remove."
+msgstr "这个 Wine 安装路径不安全，已取消删除。"
+
+msgid "Could not remove the application folder."
+msgstr "无法删除应用目录。"
+
+msgid "Could not remove a shortcut: "
+msgstr "无法删除快捷方式："
+
+msgid "The uninstall entry could not be cleaned up."
+msgstr "卸载注册表项未能清理。"
+
+msgid "The uninstall entry could not be cleaned up because Wine was not found."
+msgstr "未找到 Wine，卸载注册表项未能清理。"
+
+msgid "Some files could not be removed."
+msgstr "部分文件无法删除。"
+
+msgid "Removed the application folder and its shortcuts. User data was kept."
+msgstr "已删除应用目录和快捷方式，用户数据保留。"
+
+msgid "Removed the application shortcuts. User data was kept."
+msgstr "已删除应用快捷方式，用户数据保留。"
+
+msgid "The application folder will be deleted:"
+msgstr "将删除应用目录："
+
+msgid "Menu shortcuts for this application will also be removed."
+msgstr "同时会删除这个应用的菜单快捷方式。"
+
+msgid "Your documents and account data stay in the Wine prefix."
+msgstr "你的文档和账号数据会保留在 Wine 前缀中。"
+
+msgid "The Wine prefix for this launcher no longer exists. Only the menu entry and shortcuts can be removed."
+msgstr "这个 Wine 前缀已经不存在，只能删除菜单项和快捷方式。"
+
+msgid "The Wine prefix for this launcher no longer exists."
+msgstr "这个 Wine 前缀已经不存在。"
+
+msgid "Only the menu entry and shortcuts will be removed. Application files and data are not touched."
+msgstr "只会删除菜单项和快捷方式，应用文件和数据不会被改动。"
+
+msgid "Remove the menu entry for \"%s\"?"
+msgstr "删除“%s”的菜单项？"
+
+msgid "Remove menu entry"
+msgstr "删除菜单项"
+
+msgid "The Wine prefix no longer exists, but some shortcuts could not be removed."
+msgstr "Wine 前缀已不存在，但部分快捷方式未能删除。"
+
+msgid "The Wine prefix no longer exists. Removed the menu entry and shortcuts."
+msgstr "Wine 前缀已不存在，已删除菜单项和快捷方式。"
+
+msgid "The Wine prefix no longer exists. No menu entry was left to remove."
+msgstr "Wine 前缀已不存在，没有剩余菜单项需要删除。"

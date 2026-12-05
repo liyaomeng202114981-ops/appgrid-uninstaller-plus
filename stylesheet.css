@@ -1,0 +1,18 @@
+.appgrid-uninstaller-content {
+  spacing: 12px;
+  min-width: 420px;
+  max-width: 560px;
+}
+
+.appgrid-uninstaller-title {
+  font-size: 1.15em;
+  font-weight: bold;
+}
+
+.appgrid-uninstaller-detail {
+  opacity: 0.78;
+}
+
+.appgrid-uninstaller-toggle {
+  margin-top: 4px;
+}

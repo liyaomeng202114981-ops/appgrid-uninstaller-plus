@@ -1,0 +1,16 @@
+{
+  "uuid": "appgrid-uninstaller-plus@lym.local",
+  "name": "Uninstall Hub",
+  "description": "Right-click an app in the App Grid to uninstall Flatpak, Snap, APT, RPM, AppImage, Steam, Wine, web apps and manual launchers.",
+  "gettext-domain": "appgrid-uninstaller-plus@lym.local",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50"
+  ],
+  "version": 8,
+  "url": "https://github.com/liyaomeng202114981-ops/appgrid-uninstaller-plus"
+}
